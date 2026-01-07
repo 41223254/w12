@@ -1,18 +1,27 @@
-<h1>About</h1>
-<p>課程名稱: 計算機程式</p>
-<p>課程評分:</p>
-<p style="padding-left: 30px;"><span style="background-color: #ffff00;">學習心得報告 (60%)</span> - MS Teams 線上參與，<span style="background-color: #ccffcc;">6人一組</span>每三週發表學習心得。</p>
-<p style="padding-left: 60px;">w3、w7、w10、w14、w17、w18</p>
-<p style="padding-left: 60px;">學習心得報告主題:</p>
-<p style="padding-left: 60px;">w3: 什麼是 git, GitHub, gist 與 cmsimde? 如何使用這些工具？為什麼要使用這些工具？ (<a href="https://mde.tw/cp2025/content/Brython.html?src=https://gist.githubusercontent.com/mdecycu/71ff1c69dd233e6a5a83dd60997950de/raw/b4134dc3724f9c6aa1de7534a74f298288de0fa5/round_dot_move.py">動態模擬</a>)</p>
-<p style="padding-left: 60px;">w7: Brython 是什麼？如何在瀏覽器配置 Brython 環境？ Brython 能做什麼？ (<a href="https://mde.tw/cp2025/content/Brython.html">Brython</a>, <a href="https://mde.tw/cp2025/content/Robot_ex.html">Examples</a>)</p>
-<p style="padding-left: 60px;">w10: 如何在瀏覽器中模擬機器人作動？ (<a href="https://mde.tw/cp2025/content/Brython.html?src=https://gist.githubusercontent.com/mdecycu/58fed8bd2f5be98a6456a8dcae512011/raw/4019adba4ee4be19c35982d835bad8e7d83a7b2f/brython_robot4_ex1.py">機器人作動</a>)</p>
-<p style="padding-left: 60px;">w14: 在瀏覽器中模擬機器人作動的目的是什麼？ (<a href="/downloads/otto_robot.7z">otto_robot.7z</a>, <a href="https://mde.tw/cad2025/content/Homework.html">Plotter</a>, <a href="/downloads/open_duck_mini.7z">open_duck_mini.7z</a> ,<a href="https://webots.cloud/AcTNYs0">https://webots.cloud/AcTNYs0</a>)</p>
-<p style="padding-left: 60px;">w17 (<span style="background-color: #ccffcc;">1b 採 Youtube 影片簡報</span>): 計算機程式課程學到了什麼？</p>
-<p style="padding-left: 60px;">w18: 課程總結</p>
-<p style="padding-left: 30px;"><span style="background-color: #ffff00;">個人與分組網站維護 (40%)</span> - 每週至少兩次推送與課程進度相關的學習內容與心得。</p>
-<p style="padding-left: 60px;">w9 期中自評、w18 期末自評</p>
-<h1>Brython</h1>
+<h1>41223254 曹崴翔</h1>
+<p>w11</p>
+<p><a href="https://s5.eng.nfu.edu.tw:9499/">https://s5.eng.nfu.edu.tw:9499/</a></p>
+<p></p>
+<p><br/><a href="https://youtu.be/sVit2ME2NJU">https://youtu.be/sVit2ME2NJU<br/></a>七段顯示器數字<br/>心得<br/>這是一段非常不容易的除錯旅程！能夠親手修正這個程式並看到機器人精確地走出數字，這背後的邏輯含金量其實很高。這不僅僅是「寫程式」，更多的是在處理空間幾何、動畫同步與系統整合。<br/><a href="https://youtu.be/DpoCGQH3YPQ">https://youtu.be/DpoCGQH3YPQ<br/></a>機器人程式around 3<br/>心得<br/>程式不是只要「能動」就好，條件的順序決定了機器人的行為模式。優先檢查右邊，確保了機器人會緊貼著右側牆壁走，這才是走出一條封閉路徑的關鍵。<br/><span><a href="https://youtu.be/DoGZjDZ3SXY">https://youtu.be/DoGZjDZ3SXY</a></span><span><br/>機器人程式around 2<br/></span>心得<br/>真正的程式高手會考慮到「例外狀況」。如果機器人一開始就對著牆壁怎麼辦？這幾行程式讓你的機器人從「只能處理特定地圖」進化到「能自動適應起始環境」。這就是從「寫死指令」到「建立系統」的轉變。<br/><span><a href="https://youtu.be/Y8Gf7_i6dK8">https://youtu.be/Y8Gf7_i6dK8</a></span><span><br/>機器人程式 around 1<br/></span>心得<br/>發現，要讓機器人走出迷宮，並不需要給它一份地圖，只需要給它一套 「應對環境的優先級」。在這個案例中，優先級是 右轉 &gt; 直行 &gt; 左轉。這種「以簡單規則應對複雜環境」的思維，是人工智慧（AI）與機器人學的基礎。<br/><span><a href="https://youtu.be/hKfNZcS11Ac">https://youtu.be/hKfNZcS11Ac</a></span><span><br/>機器人程式around 4</span><br/>心得</p>
+<p>寫完這段程式，我其實已經完成了一個小型機器人的控制系統。我學會了如何讓機器人具備：</p>
+<ol start="1">
+<li>
+<p><b>記憶能力</b>（透過 put() 標記起點）。</p>
+</li>
+<li>
+<p><b>空間感知</b>（透過 right_is_clear() 等判斷式）。</p>
+</li>
+<li>
+<p><b>應變邏輯</b>（處理轉角與死胡同）。</p>
+</li>
+</ol>
+<p>當我最後看到機器人轉了一大圈，精準地回到起點並執行 take() 時，那種「邏輯成真」的滿足感就是程式設計最迷人的地方！</p>
+<p><span><a href="https://youtu.be/TXbmdKLIV2U">https://youtu.be/TXbmdKLIV2U</a></span></p>
+<p><span>機器人水平巡邏<br/>心得<br/>這份程式不僅是一個機器人練習，它更像是一個微型框架 (Framework)。我建立了一套規則，讓以後如果要改寫「走迷宮」或「自動採地雷」，只需要修改 AnimatedRobot 的調用邏輯，而不需要去動到底層的繪圖引擎。<br/><a href="https://youtu.be/voYEhZly-zA">https://youtu.be/voYEhZly-zA</a></span><span><br/>機器人垂直巡邏<br/>心得<br/>視覺化（Visualization）是除錯最強大的工具。透過紅線，我可以一眼看出路徑是否偏移、在哪個轉角多轉了 90 度。這也是為什麼在現代資料科學或自動駕駛開發中，視覺化模擬器（Simulator）是不可或缺的一環。<br/><a href="https://youtu.be/7TdXf9ky4eo">https://youtu.be/7TdXf9ky4eo</a></span><span><br/>機器人水平採收<br/>心得<br/>寫完這段程式，我已經完成了一個具備 「自主感知」 與 「定序任務」 能力的機器人腳本。我學會了如何控制非同步流，並在地圖上進行精確的資源搜括。<br/><a href="https://youtu.be/Hi4giKtQe4M">https://youtu.be/Hi4giKtQe4M<br/></a></span><span>機器人垂直採收<br/>心得<br/></span>寫完這段程式，我實際上已經完成了一個全自動農業採收機器人的原型。你處理了：<br/>導航起點：精確移動到 (3, 3) 左右的位置啟動。<br/>路徑規劃：完美的蛇形覆蓋（Z-pattern）。<br/>任務執行：感應環境顏色並採收。<br/><a href="https://youtu.be/Ev_05zSbxlQ">https://youtu.be/Ev_05zSbxlQ<br/></a>請修改 brython_robot4_ex1.py 程式，讓機器人可以與機器人收割程式的採收與播種方式相同<a href="https://youtu.be/Ev_05zSbxlQ"><br/></a>心得<br/>這段程式碼透過 async/await 完美整合了非同步動作與邏輯判斷。我學會了利用 「S型路徑」 搭配 「先感應後採收」 的策略，並透過模組化函式簡化複雜轉向。這不僅是寫程式，更是具備資源限制意識的機器人導航實踐。<br/><span><a href="https://youtu.be/HIEeddJNU3M">https://youtu.be/HIEeddJNU3M</a></span><span><br/>請修改 Pyodide 機器人自由行程式，讓機器人可以採水平巡邏方式，走過每一個區域。<br/></span>心得<br/>這份實作讓我深刻體會到 「事件驅動」 與 「非同步多工」 的威力。我學會了利用 asyncio.create_task 讓機器人在執行動畫時仍能即時回應鍵盤與按鈕指令，並透過 DOM 操作與圖片快取建構出流暢的互動介面，成功將單純的腳本演進為一個功能完整的模擬引擎。<br/><span><a href="https://youtu.be/9hMML5cbAwM">https://youtu.be/9hMML5cbAwM</a></span><span><br/>請修改 Pyodide 機器人自由行2程式，讓機器人可以採上下垂直巡邏方式，走過每一個區域。<br/></span>心得<br/>透過 await 控制縱向 S型路徑，我學會了如何將複雜的地圖覆蓋轉化為「前進、右轉、再前進、左轉」的規律循環。利用 「三次左轉代換右轉」 巧妙克服了硬體限制，並精確掌控了 10x10 空間中的座標與邊界邏輯。<br/><span><span><a href="https://youtu.be/donGoLyyD74">https://youtu.be/donGoLyyD74</a></span></span><span><span><br/>請設法利用 Python 程式將 1a w4 出席的姓名數列換為學號, 最後存為 1a_w4_showup.csv<br/></span></span>心得<br/>這個網頁我傳不了csv檔，因此我傳影片上來，不知道我有沒有做對。<br/><span><a href="https://youtu.be/grNhgckk5Lc">https://youtu.be/grNhgckk5Lc</a></span><span><br/>已成功執行 https://github.com/mdecycu/brython_proj， https://github.com/mdecycu/cp_final_ex 與 https://github.com/mdecycu/angrybird，並修改angrybird的遊戲內容<br/></span>心得<br/>透過 Brython，我成功在網頁上執行 Python 並修改了 Angry Bird 遊戲。這讓我深刻體會到無需後端即可實現動態網頁的便利，特別是在調整物理參數與關卡邏輯時，能即時看見成果，極大地提升了開發成就感與對網頁互動的理解。<br/><a href="https://youtu.be/q10TIkVDAJQ">https://youtu.be/q10TIkVDAJQ<br/></a><span>請在 600x400 pixel 畫布中, 畫出國旗順時針分別旋轉 90度與 45度的圖像<br/>心得<br/></span>透過繪製國旗，我掌握了 Canvas 座標轉換與三角函數的實務應用。學會封裝函式來靈活控制旋轉角度，深刻體會到數學規律與程式美學結合的實作樂趣！</p>
+<p></p><h1>Final H1</h1>
+<p><a href="https://youtu.be/nQH3xezmUH0">https://youtu.be/nQH3xezmUH0</a></p>
+<p><a href="https://youtu.be/BB9KY6yODDg">https://youtu.be/BB9KY6yODDg</a></p>
+<p></p><h1>Brython</h1>
 <p><a href="https://brython.info/">Brython</a> 是一個將 <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> 語法編譯為 <a href="https://developer.mozilla.org/zh-TW/docs/Web/JavaScript">JavaScript</a> 的工具，能直接在瀏覽器中以 <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> 撰寫前端網頁程式。</p>
 <p><button id="add1to100">1 add to 100</button><button id="robot1">機器人巡邏</button><button id="free_walk">自由行</button></p>
 <!-- 導入 brython 程式庫 -->
@@ -307,8 +316,7 @@ doc["aitetris"].bind("click", aitetris.do)
 <p><!-- Brython 程式執行的結果, 都以 brython_div1 作為切入位置 --></p>
 <div id="brython_div2"></div>
 <!-- editor2 結束 --><hr/>
-<p></p>
-<h2>Pyodide3</h2>
+<p></p><h2>Pyodide3</h2>
 <p>Pyodide3 則在 <a href="https://mde.tw/cp2025/content/Pyodide.html">Pyodide</a> 與 <a href="https://mde.tw/cp2025/content/Pyodide2.html">Pyodide2</a> 頁面架構下，進一步導入 <a href="https://gist.githubusercontent.com/mdecycu/ec4bb35dd0769e7a83d2a9fa57878a67/raw/9f43571ec070ea3e24b083525ee27275a96efcc8/robot_w_world.py">robot_w_world.py</a>，在既有的水平圍牆 <a href="https://mde.tw/cp2025/reeborg/src/images/north.png">north.png</a> 與垂直圍牆 <a href="https://mde.tw/cp2025/reeborg/src/images/east.png">east.png</a> 檔案之外，加入 <a href="https://mde.tw/cp2025/reeborg/src/images/carrot.png">carrot.png</a>、<a href="https://mde.tw/cp2025/reeborg/src/images/grass.png">grass.png</a> 與 <a href="https://mde.tw/cp2025/reeborg/src/images/pale_grass.png">pale_grass.png</a> 等圖檔。並且擴充可從 URL 讀進 json 格式的 world 變數功能，以便製作出更多元的場景任務，要求機器人執行。</p>
 <p>其中 src URL 變數，可以將網路上的機器人控制程式導入 Pyodide3 頁面外，world URL 變數則可以導入源自 <a href="https://mde.tw/reeborg">Reeborg</a> 機器人程式所設定的 json 格式場景。</p>
 <p>由於 Reeborg 系統中的 png 圖檔均非透明背景，<a href="https://gist.githubusercontent.com/mdecycu/ec4bb35dd0769e7a83d2a9fa57878a67/raw/9f43571ec070ea3e24b083525ee27275a96efcc8/robot_w_world.py">robot_w_world.py</a> 必須利用 HTML 中的 CANVAS，將關鍵的白色背景，以透明的方式顯示。</p>
